@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Tasks</title>
+</head>
+<body>
+    <script src="script.js"></script>
+
+    <h1>My work Tasks</h1>
+
+    <input id="taskInput" type="text" placeholder="write a task">
+    <button  onclick="addTask()"> Add </button>
+
+    <ul id="list"> </ul>
+<hr><br>
+
+<dialog id="tip">
+
+<p>Success is a decision. If you need it, work hard for it.</p>
+<strong>Tip:</strong> Set clear goals and create a plan to achieve them. Stay focused and motivated, and don't be afraid to ask for help when needed.
+<strong>Don't forget to enjoy the process!:)</strong>
+<button   onclick="document.getElementById('tip').close()"  > close  </button>
+</dialog>
+
+
+<button onclick="document.getElementById('tip').showModal()"> show tip </button>
+
+</body>
+</html>
